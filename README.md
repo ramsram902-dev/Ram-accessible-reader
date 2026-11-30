@@ -1,2 +1,7 @@
-# Ram-accessible-reader
-Read and learn anything
+# Ram Accessible Reader
+
+**Use it free in your browser: https://ram-accessible-reader-ramsram902-4060.vercel.app/**
+
+Ram Accessible Reader is a free, accessible digital library built for visually impaired learners. It offers 2,329+ free books (Tamil Nadu State Board and NCERT textbooks, Thirukkural with commentary), Previous Year Question Papers for 96+ competitive exams (TNPSC, TRB, UPSC, SSC, Banking, Railway and more), a Document Reader with OCR, Read Aloud, and Ram AI study help — all designed TalkBack-first, in Tamil and English, 100% free with no ads.
+
+Built by Ramar D, a visually impaired Computer Instructor at Karna Vidya Foundation, Sivakasi, Tamil Nadu, India.
