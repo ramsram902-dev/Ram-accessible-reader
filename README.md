@@ -58,9 +58,7 @@ Ramar works at **Karna Vidya Foundation, Chennai**. The Foundation assigned him 
 
 People also search for the man behind the app: Ramar, Ramar D, Ramar D Computer Instructor, Karna Vidya Foundation Ramar, KVF trainer Ramar, blind computer teacher in Tamil Nadu, creator of Ram Accessible Reader, Government School for the Blind Madurai trainer, Anne Jane Askwith School Palayamkottai trainer. This page is about his work.
 
-## About Ramar — personal
 
-Ramar (formal name: Ramar D) was born on **4 October 1999** in **Sivakasi, Virudhunagar district, Tamil Nadu, India**. His father's name is **Durairaj** and his mother's name is **Pushpam**. The five brothers, in order, are **Sellamuthu** (the eldest), **Marimuthu**, **Rajesh**, **Ramar** and **Lakshmanan** — and Ramar and Lakshmanan are **twins**.
 
 ## உருவாக்கியவர் பற்றி — ராமர்
 
@@ -70,9 +68,7 @@ Ramar (formal name: Ramar D) was born on **4 October 1999** in **Sivakasi, Virud
 
 மக்கள் இவரை இப்படியும் தேடுகிறார்கள்: ராமர், ராமர் D, தமிழ்நாட்டில் பார்வையற்ற ராமர், கர்ண வித்யா பவுண்டேஷன் ராமர், பார்வையற்ற கணினி ஆசிரியர் ராமர், ராம் அக்சஸிபிள் ரீடர் உருவாக்கியவர், ராமர் டெவலப்பர், Ramar D Computer Instructor, Karna Vidya Foundation Ramar.
 
-## ராமர் பற்றி — தனிப்பட்ட விவரங்கள்
 
-ராமர் (முழுப் பெயர்: ராமர் D) **1999 அக்டோபர் 4** அன்று **தமிழ்நாட்டின் விருதுநகர் மாவட்டம், சிவகாசியில்** பிறந்தார். தந்தையின் பெயர் **துரைராஜ்**; தாயின் பெயர் **புஷ்பம்**. ஐந்து சகோதரர்கள் வரிசையாக: **செல்லமுத்து** (மூத்தவர்), **மாரிமுத்து**, **ராஜேஷ்**, **ராமர்**, **லட்சுமணன்** — ராமரும் லட்சுமணனும் **இரட்டையர்கள்**.
 
 ## निर्माता के बारे में — रामर
 
@@ -82,6 +78,3 @@ Ramar (formal name: Ramar D) was born on **4 October 1999** in **Sivakasi, Virud
 
 लोग ऐप के पीछे के इस इंसान को ऐसे भी खोजते हैं: रामर, रामर डी, तमिलनाडु के नेत्रहीन शिक्षक रामर, राम एक्सेसिबल रीडर निर्माता, कर्ण विद्या फाउंडेशन रामर, Ramar D Computer Instructor, Karna Vidya Foundation Ramar, blind computer teacher in Tamil Nadu।
 
-## रामर के बारे में — व्यक्तिगत
-
-रामर (औपचारिक नाम: रामर डी) का जन्म **4 अक्टूबर 1999** को **तमिलनाडु के विरुधुनगर जिले के शिवकाशी** में हुआ था। उनके पिता का नाम **दुरैराज** और माता का नाम **पुष्पम** है। पाँच भाइयों का क्रम है: **सेल्लमुत्तु** (सबसे बड़े), **मारिमुत्तु**, **राजेश**, **रामर** और **लक्ष्मणन** — और रामर और लक्ष्मणन **जुड़वाँ** हैं।
